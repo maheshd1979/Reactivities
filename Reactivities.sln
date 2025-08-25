@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34309.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reactivities", "Reactivities.csproj", "{51EB1BC7-1EC3-4948-849C-3C98F748E499}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51EB1BC7-1EC3-4948-849C-3C98F748E499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51EB1BC7-1EC3-4948-849C-3C98F748E499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51EB1BC7-1EC3-4948-849C-3C98F748E499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51EB1BC7-1EC3-4948-849C-3C98F748E499}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C2BFD95-2B3C-4001-A462-3E25D822F899}
+	EndGlobalSection
+EndGlobal
